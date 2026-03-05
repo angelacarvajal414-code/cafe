@@ -1,0 +1,166 @@
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+/* COLORES */
+:root{
+    --vino:#5c0f1a;
+    --naranja:#f28c28;
+    --blanco:#ffffff;
+}
+
+/* HEADER */
+header{
+    position:fixed;
+    width:100%;
+    top:0;
+    left:0;
+    z-index:100;
+    background:var(--vino);
+    padding:20px 60px;
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:var(--blanco);
+    font-size:20px;
+    font-weight:600;
+}
+
+.logo span{
+    margin-left:5px;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--blanco);
+    font-weight:400;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:var(--naranja);
+}
+
+.login-icon{
+    color:var(--blanco);
+    font-size:20px;
+    border:1px solid var(--blanco);
+    padding:8px;
+    border-radius:50%;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.login-icon:hover{
+    background:var(--naranja);
+    border:none;
+}
+
+/* HERO */
+.hero{
+    background:var(--vino);
+    min-height:100vh;
+    padding:140px 60px 60px;
+    color:var(--blanco);
+}
+
+.hero-content{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.hero-text{
+    max-width:50%;
+}
+
+.highlight{
+    color:var(--naranja);
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.hero-text h1{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:30px;
+    font-size:16px;
+    line-height:1.6;
+}
+
+.buttons{
+    display:flex;
+    gap:20px;
+}
+
+.btn{
+    padding:12px 25px;
+    border-radius:25px;
+    text-decoration:none;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.primary{
+    background:var(--naranja);
+    color:#000;
+}
+
+.secondary{
+    background:var(--naranja);
+    color:#000;
+}
+
+.btn:hover{
+    opacity:0.8;
+}
+
+/* IMAGE */
+.hero-image img{
+    width: 500px;
+    background: transparent;
+    mix-blend-mode: screen;
+    filter: brightness(1.1) contrast(1.1);
+    border: 25px solid transparent;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+
+    .hero-content{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .hero-text{
+        max-width:100%;
+    }
+
+    .hero-image img{
+        width:300px;
+        margin-top:40px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+}
